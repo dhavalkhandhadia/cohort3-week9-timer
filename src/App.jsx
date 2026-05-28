@@ -64,6 +64,7 @@ function App() {
     setPage(1);
   };
 
+function App() {
   return (
     <div className="page">
       <div className="shell">
